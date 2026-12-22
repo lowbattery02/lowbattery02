@@ -1,11 +1,15 @@
-<img src="Иллюстрация_без_названия.png" width="150"> Nora - 14 
+<img src="Иллюстрация_без_названия.png" width="150"> 
 
  <p align="center">
   well, hi. 
+  Nora - 14 - RU
 </p>
 fav albums:
 <p align="center">
   <img src="IMG_7620.jpeg" width="100">
   <img src="IMG_7619.jpeg" width="100">
   <img src="IMG_7622.jpeg" width="100">
-</p>
+</p> 
+
+films & series: 
+Marble Hornets ⦻, союз серокрылых. severance, Breaking Bad - я помру раньше, чем досмотрю это :(
