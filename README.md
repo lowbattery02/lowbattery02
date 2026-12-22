@@ -1,4 +1,4 @@
-about me:<br>
+**about me:**<br>
 name: Nora<br>
 age: 14<br>
 fav music: Nirvana, My Chemical Romance, Radiohead, Ethel Cain.<br>
