@@ -1,19 +1,9 @@
 **about me:**<br>
-name: Nora<br>
-age: 14<br>
-fav music: Nirvana, My Chemical Romance, Radiohead, Ethel Cain.<br>
-<br>
+name: Nora. age: 14. fav music: nirvana,<br>
+my chemical romance, radiohead, ethel cain.
 
-**likes:**<br>
-запах мокрой древесины<br>
-зелёный чай<br>
-рисование<br>
-картинки с шакальным качеством<br>
-опоссумы<br>
-<br>
+**likes:** запах мокрой древесины, зеленый чай,<br>
+рисование, картинки с шакальным качеством, опоссумы.
 
-**dislikes:**<br>
-зима<br>
-романтика в хоррор фильмах<br>
-реклама<br>
-кривая чёлка
+**dislikes:** зима, романтика в хоррор фильмах, 
+реклама, кривая чёлка.
