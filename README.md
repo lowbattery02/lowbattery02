@@ -13,8 +13,8 @@ fav albums:
   <img src="IMG_7622.jpeg" width="100">
 </p> 
 
-films & series: 
+series: 
 
-Marble Hornets ⦻, союз серокрылых, щегол, бегущий по лезвию.
+Marble Hornets ⦻, союз серокрылых.
 
 еще смотрю: south park, severance, Breaking Bad (помру раньше, чем досмотрю это)
