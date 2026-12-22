@@ -12,5 +12,5 @@ fav albums:
 </p> 
 
 films & series: 
-Marble Hornets ⦻, союз серокрылых. 
-все еще смотрю: south park, severance, Breaking Bad (я помру раньше, чем досмотрю это)
+Marble Hornets ⦻, союз серокрылых, щегол, бегущий по лезвию. 
+все еще смотрю: south park, severance, Breaking Bad (помру раньше, чем досмотрю это)
