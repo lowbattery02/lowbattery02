@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**lowbattery02/lowbattery02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# well, hello.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*make yourself at home.*
+
+**NORA / LOWBATTERY02**
+
+</div>
+
+---
+
+### ABOUT ME — 
+- name: Nora
+- age: 14
+- languages:Russian
+
+### INTERESTS — интересы
+- music: nirvana,my chemical romance, grimes, ethel cain.
+- hobbies: drawing.
+
+### FAVOURITES — любимое
+- favourite album: "in utero" - nirvana.
+- favourite media: Marble Hornets⦻,Haibane Renmei,south park.
+
+### RANDOM STUFF — всякое
+- things I like: Scent of wet wood,opossums.
+- things I dislike:Advertisements,Romance in horror,Religious fanatics,- 
+Winter,AI in art, 
+### FIND ME — где меня найти
+- pony town:
+- pinterest:
+- other:
+
+---
+
+<div align="center">
+
+*thanks for visiting!*
+
+</div>
