@@ -13,8 +13,4 @@ fav albums:
   <img src="IMG_7622.jpeg" width="100">
 </p> 
 
-series: 
 
-Marble Hornets ⦻, союз серокрылых.
-
-еще смотрю: south park, severance, Breaking Bad (помру раньше, чем досмотрю это)
