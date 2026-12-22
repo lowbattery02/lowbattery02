@@ -3,7 +3,7 @@
  <p align="center">
   hi. 
   
-  Nora - 14 - RU
+  
   
 </p>
 fav albums:
