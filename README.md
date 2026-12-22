@@ -2,7 +2,9 @@
 
  <p align="center">
   well, hi. 
+  
   Nora - 14 - RU
+  
 </p>
 fav albums:
 <p align="center">
@@ -12,5 +14,7 @@ fav albums:
 </p> 
 
 films & series: 
-Marble Hornets ⦻, союз серокрылых, щегол, бегущий по лезвию. 
-все еще смотрю: south park, severance, Breaking Bad (помру раньше, чем досмотрю это)
+
+Marble Hornets ⦻, союз серокрылых, щегол, бегущий по лезвию.
+
+еще смотрю: south park, severance, Breaking Bad (помру раньше, чем досмотрю это)
