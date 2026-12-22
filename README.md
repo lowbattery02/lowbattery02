@@ -1,7 +1,7 @@
 <img src="Иллюстрация_без_названия.png" width="150"> 
 
  <p align="center">
-  well, hi. 
+  hi. 
   
   Nora - 14 - RU
   
